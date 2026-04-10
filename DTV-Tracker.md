@@ -1,5 +1,3 @@
-# DTV Tracker
-
 The DTV Tracker is intended to increase charity capability while limiting long-term charity burden.
 
 It sits within the wider DTV digital landscape alongside the website, SharePoint, Teams/Entra, Eventbrite, and paper-based fallbacks used on the day.
