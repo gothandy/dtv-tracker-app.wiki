@@ -22,7 +22,7 @@ That means changes should be judged not only by what they add, but by what they 
 
 ## Milestones
 
-- [V2.1 Self-Service Booking, Cancellation and Spaces](url)
+- [V2.1 Self-Service Booking, Cancellation and Spaces](/V2.1-Self‐Service-Booking,-Cancellation-and-Spaces)
 
 ## Key principles
 
