@@ -1,53 +1,36 @@
-# Purpose
+# DTV Tracker
 
-The Tracker App is intended to increase charity capability while limiting long-term charity burden.
+The DTV Tracker is intended to increase charity capability while limiting long-term charity burden.
 
-This wiki area is for material that helps Trustees, contributors, and future maintainers understand:
+It sits within the wider DTV digital landscape alongside the website, SharePoint, Teams/Entra, Eventbrite, and paper-based fallbacks used on the day.
 
-- what the Tracker is for
-- how it fits into the wider DTV IT landscape
-- what milestones are being proposed and why
-- what architectural principles are guiding decisions
+## Purpose
 
-# How to use this folder
+The Tracker exists to help DTV:
 
-- Draft and refine pages here first
-- Review them in context with the codebase and issue backlog
-- Promote agreed pages to the live GitHub Wiki when ready
-- Keep implementation-heavy material in `docs/`, not here
+- welcome people into volunteering more clearly
+- support self-service where it reduces admin burden
+- improve the quality and accuracy of volunteer bookings and attendance
+- coordinate volunteers more effectively over time
+- retain organisational ownership of data and processes
 
-# What belongs here
+## Planning lens
 
-Examples:
+The main planning lens for the Tracker is:
 
-- milestone one-pagers
-- system overview pages
-- website/app/data boundary notes
-- architecture principles written in plain English
-- decision summaries for Trustees or Steering Group
+**high charity value weighed against long-term charity burden**
 
-# What does not belong here
-
-Keep these in the main `docs/` area instead:
-
-- API contracts
-- route/module structure notes
-- deploy/setup instructions
-- low-level implementation detail
-- code migration notes
-- test setup details
-
-# Current pages
+That means changes should be judged not only by what they add, but by what they ask the charity to carry afterwards in maintenance, complexity, dependency, and operational risk.
 
 ## Milestones
 
 - [V2.1 Self-Service Booking, Cancellation and Spaces](milestones/v2.1-self-service-booking-cancellation-and-spaces.md)
 - [Milestone Template](milestones/milestone-template.md)
 
-# Working principle
+## Key principles
 
-The main planning lens for the Tracker is:
-
-**high charity value weighed against long-term charity burden**
-
-That means features and changes should be judged not only by what they add, but by what they ask the charity to carry afterwards in maintenance, complexity, dependency, and operational risk.
+- keep the charity's data open and understandable
+- avoid making the Tracker the only viable operational path too early
+- preserve sensible fallbacks such as Eventbrite and paper registration where needed
+- build capability in a way the charity can realistically maintain
+- prefer clarity, resilience, and reversibility over cleverness
