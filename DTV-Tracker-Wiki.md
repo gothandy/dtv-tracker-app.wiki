@@ -2,7 +2,7 @@
 
 The Tracker App is intended to increase charity capability while limiting long-term charity burden.
 
-This staging area is for material that helps Trustees, contributors, and future maintainers understand:
+This wiki area is for material that helps Trustees, contributors, and future maintainers understand:
 
 - what the Tracker is for
 - how it fits into the wider DTV IT landscape
